@@ -25,6 +25,18 @@ const Experience = () => {
             title: "FontFella",
             highlight: false,
             description: "A parametric font-generation tool built purely for fun. Proof that the best way to learn a new stack is to chase an idea you can't stop thinking about."
+        },
+        {
+            label: "Solving one small problem well",
+            title: "FlowQuote",
+            highlight: true,
+            description: "Small service teams send quotes and rarely have time to follow up. FlowQuote does it by email, from their own Gmail, until the client answers. Taking it live meant passing Google's review for Gmail access and running subscription billing end to end."
+        },
+        {
+            label: "Onto the Microsoft Store",
+            title: "Pressleaf",
+            highlight: true,
+            description: "When Microsoft retired Publisher, I built a Windows app for the files it left behind. Pressleaf opens .pub files back to version 1.0 from 1991, pairing an open-source layout engine with my own reader for what the engine gets wrong. It's written in C# and .NET and published in the Microsoft Store."
         }
     ];
 
